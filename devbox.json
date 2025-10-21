@@ -3,7 +3,8 @@
   "packages": [
     "python3",
     "poetry",
-    "gdal@latest"
+    "gdal@latest",
+    "ps@latest"
   ],
   "shell": {"init_hook": "poetry env activate"}
 }
